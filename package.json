@@ -58,14 +58,14 @@
     "aria-live-capture": "^2.0.0"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "^12.3.1",
-    "@types/node": "^25.9.12",
+    "@rollup/plugin-typescript": "^12.4.0",
+    "@types/node": "^25.9.13",
     "@vitest/expect": "^5.1.2",
     "esbuild": "^0.28.2",
-    "jsdom": "^31.0.1",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "rollup": "^4.70.0",
+    "jsdom": "^31.2.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "rollup": "^4.70.2",
     "rollup-plugin-dts": "^6.5.1",
     "rollup-plugin-esbuild": "^6.2.1",
     "rollup-plugin-local-import": "^1.2.0",
@@ -73,5 +73,5 @@
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@11.29.0"
+  "packageManager": "pnpm@11.29.1"
 }
